@@ -1,5 +1,37 @@
 [
   {
+    "title": "The Young and the Damned",
+    "year": 1950,
+    "decade": "1950s",
+    "director": "Luis Buñuel",
+    "country": "Mexico",
+    "genre": "Drama, Crime",
+    "runtime": 82,
+    "poster": "https://image.tmdb.org/t/p/w342/cDCvmYoyqFg4CuSMtGMvCpfOIEw.jpg",
+    "imdb_id": "tt0042804",
+    "tmdb_id": 800,
+    "synopsis": "A group of juvenile delinquents live a violent life in the infamous slums of Mexico City; among them Pedro, whose morality is gradually corrupted and destroyed by the others.",
+    "cast": [
+      "Estela Inda",
+      "Miguel Inclán",
+      "Alfonso Mejía"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "Los olvidados",
+      "Medelijden met hen",
+      "Pitié pour eux"
+    ],
+    "lb": "https://letterboxd.com/tmdb/800/",
+    "imdb_score": 8.2,
+    "score": 8.2,
+    "id": "1795945312613utx9hg2vva",
+    "priority": "Someday",
+    "owned": false,
+    "added": 1795945312613,
+    "has4k": false
+  },
+  {
     "title": "Pixote",
     "year": 1980,
     "decade": "1980s",
