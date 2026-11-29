@@ -1,5 +1,42 @@
 [
   {
+    "title": "Happy as Lazzaro",
+    "year": 2018,
+    "decade": "2010s",
+    "director": "Alice Rohrwacher",
+    "country": "France",
+    "genre": "Drama, Fantasy",
+    "runtime": 128,
+    "poster": "https://image.tmdb.org/t/p/w342/j4x1O6G0cbchHQwNsEZ0DntOJMJ.jpg",
+    "imdb_id": "tt6752992",
+    "tmdb_id": 481432,
+    "synopsis": "Purehearted teen Lazzaro is content living as a sharecropper in rural Italy, but an unlikely friendship with the marquise’s son will change his world.",
+    "cast": [
+      "Adriano Tardiolo",
+      "Agnese Graziani",
+      "Luke Chikovani"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "Heureux comme Lazzaro",
+      "Lazzaro Felice",
+      "Lazzaro felice",
+      "Lazzaro feliz",
+      "Lykkelige Lazzaro",
+      "Щастливият Лазаро",
+      "행복한 라짜로"
+    ],
+    "lb": "https://letterboxd.com/tmdb/481432/",
+    "imdb_score": 7.5,
+    "mc_score": 87,
+    "score": 8.1,
+    "id": "1795945024984yve1sul5p9o",
+    "priority": "Someday",
+    "owned": false,
+    "added": 1795945024985,
+    "has4k": false
+  },
+  {
     "title": "Girlhood",
     "year": 2014,
     "decade": "2010s",
