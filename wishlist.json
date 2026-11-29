@@ -4028,56 +4028,6 @@
     ]
   },
   {
-    "id": "1780708605633rcbm95588h",
-    "title": "The Prestige",
-    "year": 2006,
-    "director": "Christopher Nolan",
-    "poster": "https://image.tmdb.org/t/p/w342/Ag2B2KHKQPukjH7WutmgnnSNurZ.jpg",
-    "imdb_id": "tt0482571",
-    "genre": "Drama, Mystery, Sci-Fi",
-    "country": "United Kingdom",
-    "runtime": 130,
-    "priority": "Someday",
-    "notes": null,
-    "owned": false,
-    "added": 1780708605633,
-    "tmdb_id": 1124,
-    "imdb_score": 8.2,
-    "score": 8.2,
-    "similar": [
-      {
-        "title": "Mr. K",
-        "year": 2025,
-        "imdb_id": "tt7972570"
-      },
-      {
-        "title": "Marjorie Prime",
-        "year": 2017,
-        "imdb_id": "tt4978710"
-      }
-    ],
-    "rt_score": 0.77,
-    "lb": "https://boxd.it/293w",
-    "lb_score": 4.28,
-    "synopsis": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly consequences.",
-    "cast": [
-      "Hugh Jackman",
-      "Christian Bale",
-      "Michael Caine"
-    ],
-    "female_director": false,
-    "alt_titles": [
-      "A tökéletes trükk",
-      "El Truco Final",
-      "El Truco Final (El Prestigio)",
-      "O Grande Truque",
-      "O Terceiro Passo",
-      "Prestij",
-      "Prestiż",
-      "Престиж"
-    ]
-  },
-  {
     "id": "1780708565100fnaw8utbhyo",
     "title": "The Father",
     "year": 2020,
