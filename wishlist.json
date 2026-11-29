@@ -1,5 +1,37 @@
 [
   {
+    "title": "Barren Lives",
+    "year": 1963,
+    "decade": "1960s",
+    "director": "Nelson Pereira dos Santos",
+    "country": "Brazil",
+    "genre": "Drama, Western",
+    "runtime": 100,
+    "poster": "https://image.tmdb.org/t/p/w342/bBb4GiCZul2W6hhV8sbbnBnlhuE.jpg",
+    "imdb_id": "tt0057654",
+    "tmdb_id": 836,
+    "synopsis": "A destitute family tries to escape the drought in the backlands of northeastern Brazil. Fabiano (Átila Iório), Sinhá Vitória (Maria Ribeiro), their two children and their dog Baleia wander aimlessly and almost hopelessly through the remote interior, surviving the forces of nature and the cruelty of men. An adaptation of the work by Graciliano Ramos.",
+    "cast": [
+      "Átila Iório",
+      "Maria Ribeiro",
+      "Baleia"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "Tørre liv",
+      "Vidas Secas",
+      "Иссушенные жизни"
+    ],
+    "lb": "https://letterboxd.com/tmdb/836/",
+    "imdb_score": 7.5,
+    "score": 7.5,
+    "id": "1795945241721piethsf0eyp",
+    "priority": "Someday",
+    "owned": false,
+    "added": 1795945241721,
+    "has4k": false
+  },
+  {
     "title": "Black God, White Devil",
     "year": 1964,
     "decade": "1960s",
