@@ -1,5 +1,39 @@
 [
   {
+    "title": "Girlhood",
+    "year": 2014,
+    "decade": "2010s",
+    "director": "Céline Sciamma",
+    "country": "France",
+    "genre": "Drama",
+    "runtime": 112,
+    "poster": "https://image.tmdb.org/t/p/w342/qZ52DlSVguX0WHYoiOD464IIONd.jpg",
+    "imdb_id": "tt3655522",
+    "tmdb_id": 266082,
+    "synopsis": "Oppressed by her family setting, dead-end school prospects and the boys law in the neighborhood, Marieme starts a new life after meeting a group of three free-spirited girls. She changes her name, her dress code, and quits school to be accepted in the gang, hoping that this will be a way to freedom.",
+    "cast": [
+      "Karidja Touré",
+      "Assa Sylla",
+      "Lindsay Karamoh"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "Bande de filles",
+      "La banda de las chicas",
+      "Mädchenbande",
+      "Девичество"
+    ],
+    "lb": "https://letterboxd.com/tmdb/266082/",
+    "imdb_score": 6.9,
+    "mc_score": 85,
+    "score": 7.7,
+    "id": "179594499743538ivw2e2k28",
+    "priority": "Someday",
+    "owned": false,
+    "added": 1795944997435,
+    "has4k": false
+  },
+  {
     "title": "Petite Maman",
     "year": 2021,
     "decade": "2020s",
