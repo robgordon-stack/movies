@@ -1,5 +1,42 @@
 [
   {
+    "title": "Pixote",
+    "year": 1980,
+    "decade": "1980s",
+    "director": "Héctor Babenco",
+    "country": "Brazil",
+    "genre": "Crime, Drama",
+    "runtime": 127,
+    "poster": "https://image.tmdb.org/t/p/w342/zaBtclnYKv2JkgRDQ7OiFtWHm4e.jpg",
+    "imdb_id": "tt0082912",
+    "tmdb_id": 42148,
+    "synopsis": "10-year-old Pixote endures torture, degradation, and corruption at a local youth detention center where two of its members are murdered by policemen who frame Lilica, a 17-year-old trans hustler. Pixote helps Lilica and three other boys escape and they start to make their living by a life of crime which only escalates to more violence and death.",
+    "cast": [
+      "Fernando Ramos da Silva",
+      "Jorge Julião",
+      "Gilberto Moura"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "Asphalt-Haie",
+      "Het Recht van de Zwakste",
+      "Pixote – heikomman laki",
+      "Pixote, gatans barn",
+      "Pixote, la legge del più debole",
+      "Pixote, la ley del más débil",
+      "Pixote, la loi du plus faible",
+      "Pixote, ta hamini tou São Paulo"
+    ],
+    "lb": "https://letterboxd.com/tmdb/42148/",
+    "imdb_score": 7.9,
+    "score": 7.9,
+    "id": "1795945276290xqukyd7zasc",
+    "priority": "Someday",
+    "owned": false,
+    "added": 1795945276290,
+    "has4k": false
+  },
+  {
     "title": "Barren Lives",
     "year": 1963,
     "decade": "1960s",
