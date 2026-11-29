@@ -1,5 +1,38 @@
 [
   {
+    "title": "Seven Beauties",
+    "year": 1975,
+    "decade": "1970s",
+    "director": "Lina Wertmüller",
+    "country": "Italy",
+    "genre": "Comedy, Drama, War",
+    "runtime": 116,
+    "poster": "https://image.tmdb.org/t/p/w342/i0ZLApe4mIQWopELhEPxOQziDBh.jpg",
+    "imdb_id": "tt0075040",
+    "tmdb_id": 37550,
+    "synopsis": "Pasqualino Frafuso, known in Naples as \"Pasqualino Seven Beauties\" is a petty thief who lives off of the profits of his seven sisters while claiming to protect their honor at any cost, Pasqualino is arrested for murder and later sent to fight in the army after committing sexual assault. The Germans capture him and he gets sent to a concentration camp where he plots to make his escape by seducing a German officer.",
+    "cast": [
+      "Giancarlo Giannini",
+      "Fernando Rey",
+      "Shirley Stoler"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "7 Beauties",
+      "Pasqualino Settebellezze",
+      "Sieben Schönheiten",
+      "Syv skjønnheter"
+    ],
+    "lb": "https://letterboxd.com/tmdb/37550/",
+    "imdb_score": 7.7,
+    "score": 7.7,
+    "id": "179594508959520c4a9mhuy5",
+    "priority": "Someday",
+    "owned": false,
+    "added": 1795945089595,
+    "has4k": false
+  },
+  {
     "title": "The Hitch-Hiker",
     "year": 1953,
     "decade": "1950s",
