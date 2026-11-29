@@ -1,5 +1,36 @@
 [
   {
+    "title": "Hyenas",
+    "year": 1992,
+    "decade": "1990s",
+    "director": "Djibril Diop Mambéty",
+    "country": "Senegal",
+    "genre": "Drama, Comedy",
+    "runtime": 110,
+    "poster": "https://image.tmdb.org/t/p/w342/or2P5W4SHTOYS40F2LifY8wm1e4.jpg",
+    "imdb_id": "tt0104467",
+    "tmdb_id": 124085,
+    "synopsis": "A now-rich woman returns to her poor desert hometown to propose a deal to the populace: her fortune, in exchange for the death of the man who years earlier abandoned her and left her with his child.",
+    "cast": [
+      "Djibril Diop Mambéty",
+      "Mansour Diouf",
+      "Ami Diakhate"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "Hyènes",
+      "하이에나들"
+    ],
+    "lb": "https://letterboxd.com/tmdb/124085/",
+    "imdb_score": 7.4,
+    "score": 7.4,
+    "id": "1795945420629g3qgav4p29v",
+    "priority": "Someday",
+    "owned": false,
+    "added": 1795945420629,
+    "has4k": false
+  },
+  {
     "title": "Xala",
     "year": 1975,
     "decade": "1970s",
