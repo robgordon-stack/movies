@@ -1,5 +1,42 @@
 [
   {
+    "title": "My Darling Clementine",
+    "year": 1946,
+    "decade": "1940s",
+    "director": "John Ford",
+    "country": "United States",
+    "genre": "Western",
+    "runtime": 97,
+    "poster": "https://image.tmdb.org/t/p/w342/o7G5klSt9i8LQZdUNvrWUJbbxAO.jpg",
+    "imdb_id": "tt0038762",
+    "tmdb_id": 3088,
+    "synopsis": "Three brothers stop off for a night in the town of Tombstone. The next morning they find one of their brothers dead and their cattle stolen. They decide to take revenge on the culprits.",
+    "cast": [
+      "Henry Fonda",
+      "Linda Darnell",
+      "Victor Mature"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "De wilde jacht",
+      "Erämaan laki",
+      "John Ford's My Darling Clementine",
+      "Kôya no kettô",
+      "La meva estimada Clementine",
+      "Laglöst land",
+      "Mein Liebling Clementine",
+      "Η ζωή αξίζει μία σφαίρα"
+    ],
+    "lb": "https://letterboxd.com/tmdb/3088/",
+    "imdb_score": 7.7,
+    "score": 7.7,
+    "id": "1795946555017cg606s8q3jo",
+    "priority": "High",
+    "owned": false,
+    "added": 1795946555017,
+    "has4k": false
+  },
+  {
     "title": "The Cloud-Capped Star",
     "year": 1960,
     "decade": "1960s",
