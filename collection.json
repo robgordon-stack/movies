@@ -48230,5 +48230,42 @@
     "format": "4K Blu-ray",
     "watched": false,
     "spine": ""
+  },
+  {
+    "title": "The Prestige",
+    "year": 2006,
+    "decade": "2000s",
+    "director": "Christopher Nolan",
+    "country": "Uk",
+    "genre": "Drama, Mystery, Sci-Fi",
+    "runtime": 131,
+    "poster": "https://image.tmdb.org/t/p/w342/Ag2B2KHKQPukjH7WutmgnnSNurZ.jpg",
+    "imdb_id": "tt0482571",
+    "tmdb_id": 1124,
+    "synopsis": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly consequences.",
+    "cast": [
+      "Hugh Jackman",
+      "Christian Bale",
+      "Michael Caine"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "A tökéletes trükk",
+      "El Truco Final",
+      "El Truco Final (El Prestigio)",
+      "O Grande Truque",
+      "O Terceiro Passo",
+      "Prestij",
+      "Prestiż",
+      "Престиж"
+    ],
+    "lb": "https://letterboxd.com/tmdb/1124/",
+    "imdb_score": 8.5,
+    "mc_score": 66,
+    "score": 7.6,
+    "distributor": "",
+    "format": "4K Blu-ray",
+    "watched": false,
+    "spine": ""
   }
 ]
