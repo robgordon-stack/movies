@@ -1,5 +1,43 @@
 [
   {
+    "title": "Goodbye, Dragon Inn",
+    "year": 2003,
+    "decade": "2000s",
+    "director": "Tsai Ming-liang",
+    "country": "Taiwan",
+    "genre": "Drama",
+    "runtime": 82,
+    "poster": "https://image.tmdb.org/t/p/w342/js1uTY2FuKspVRQWLudFkEteFI5.jpg",
+    "imdb_id": "tt0377556",
+    "tmdb_id": 56616,
+    "synopsis": "On a dark, wet night in Taipei City, a cavernous old picture palace is about to close its doors forever. A meager audience, the remaining few staff, and perhaps even a ghost or two, watch King Hu’s wuxia classic \"Dragon Inn\", each haunted by memories and desires evoked by cinema itself.",
+    "cast": [
+      "Lee Kang-sheng",
+      "Chen Shiang-Chyi",
+      "Kiyonobu Mitamura"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "Adeus, Dragon Inn",
+      "Bu jian bu san",
+      "Bu san",
+      "Bú sàn",
+      "Good Bye Dragon Inn",
+      "Zbogom zmajevo gnezdo",
+      "Zbogom, Dragon Inn",
+      "Прибежище дракона"
+    ],
+    "lb": "https://letterboxd.com/tmdb/56616/",
+    "imdb_score": 7.1,
+    "mc_score": 83,
+    "score": 7.7,
+    "id": "17959459899125rvm27svx5k",
+    "priority": "High",
+    "owned": false,
+    "added": 1795945989912,
+    "has4k": false
+  },
+  {
     "title": "Still Life",
     "year": 2006,
     "decade": "2000s",
