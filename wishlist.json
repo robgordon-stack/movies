@@ -1,5 +1,38 @@
 [
   {
+    "title": "Wings",
+    "year": 1966,
+    "decade": "1960s",
+    "director": "Larisa Shepitko",
+    "country": "Soviet Union",
+    "genre": "Drama",
+    "runtime": 85,
+    "poster": "https://image.tmdb.org/t/p/w342/sGWFjV5e86OJWxs8QYbwo9MHtyL.jpg",
+    "imdb_id": "tt0061196",
+    "tmdb_id": 50013,
+    "synopsis": "Former fighter pilot turned provincial schoolmistress Nadezhda Petrovna struggles to adapt to peacetime, having internalised military ideals of service and obedience.",
+    "cast": [
+      "Maya Bulgakova",
+      "Zhanna Bolotova",
+      "Pantelejmon Krymov"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "Krylya",
+      "Le ali",
+      "Siivet",
+      "Крылья"
+    ],
+    "lb": "https://letterboxd.com/tmdb/50013/",
+    "imdb_score": 7.6,
+    "score": 7.6,
+    "id": "1795945130784knta056otmc",
+    "priority": "Someday",
+    "owned": false,
+    "added": 1795945130784,
+    "has4k": false
+  },
+  {
     "title": "Seven Beauties",
     "year": 1975,
     "decade": "1970s",
