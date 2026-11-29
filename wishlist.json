@@ -1,5 +1,39 @@
 [
   {
+    "title": "Chocolat",
+    "year": 1988,
+    "decade": "1980s",
+    "director": "Claire Denis",
+    "country": "France",
+    "genre": "Drama",
+    "runtime": 104,
+    "poster": "https://image.tmdb.org/t/p/w342/opJnIodpg8HPu9UiNXkKX8UXFsw.jpg",
+    "imdb_id": "tt0094868",
+    "tmdb_id": 41951,
+    "synopsis": "On her way to visit her childhood home in a colonial outpost in Northern Cameroon, a young French woman recalls her childhood, her memories concentrating on her family's houseboy.",
+    "cast": [
+      "Isaach de Bankolé",
+      "Giulia Boschi",
+      "François Cluzet"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "Chocolate",
+      "巧克力",
+      "초콜렛",
+      "초콜릿"
+    ],
+    "lb": "https://letterboxd.com/tmdb/41951/",
+    "imdb_score": 7.3,
+    "mc_score": 81,
+    "score": 7.7,
+    "id": "1795944697842659p7r81xqw",
+    "priority": "High",
+    "owned": false,
+    "added": 1795944697842,
+    "has4k": false
+  },
+  {
     "title": "To Wong Foo, Thanks for Everything! Julie Newmar",
     "year": 1995,
     "decade": "1990s",
