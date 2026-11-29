@@ -1,5 +1,42 @@
 [
   {
+    "title": "Yeelen",
+    "year": 1987,
+    "decade": "1980s",
+    "director": "Souleymane Cissé",
+    "country": "Burkina Faso",
+    "genre": "Drama, Fantasy",
+    "runtime": 105,
+    "poster": "https://image.tmdb.org/t/p/w342/xjckmcnKK6Ex6wHrVydu4F21h3t.jpg",
+    "imdb_id": "tt0094349",
+    "tmdb_id": 71329,
+    "synopsis": "A young man with magical powers journeys to his uncle to request help in fighting his sorcerer father.",
+    "cast": [
+      "Issiaka Kane",
+      "Balla Moussa Keita",
+      "Aoua Sangare"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "Brightness",
+      "Das Licht",
+      "Det magiska ljuset",
+      "La Lumière",
+      "La luz",
+      "Yeelen: Das Licht",
+      "Yeelen: Το Φως",
+      "Światło"
+    ],
+    "lb": "https://letterboxd.com/tmdb/71329/",
+    "imdb_score": 6.9,
+    "score": 6.9,
+    "id": "1795945443558ka4ygmf3txe",
+    "priority": "Someday",
+    "owned": false,
+    "added": 1795945443558,
+    "has4k": false
+  },
+  {
     "title": "Hyenas",
     "year": 1992,
     "decade": "1990s",
