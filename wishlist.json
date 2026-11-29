@@ -1,5 +1,43 @@
 [
   {
+    "title": "Near Dark",
+    "year": 1987,
+    "decade": "1980s",
+    "director": "Kathryn Bigelow",
+    "country": "United States",
+    "genre": "Horror",
+    "runtime": 94,
+    "poster": "https://image.tmdb.org/t/p/w342/hVhFNn3IQxxARvnpLIKMx8ZfTtG.jpg",
+    "imdb_id": "tt0093605",
+    "tmdb_id": 11879,
+    "synopsis": "A farm boy reluctantly becomes a member of the undead when a girl he meets turns out to be part of a band of vampires who roam the highways in stolen cars.",
+    "cast": [
+      "Adrian Pasdar",
+      "Jenny Wright",
+      "Lance Henriksen"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "Aux frontières de l'aube",
+      "Blisko ciemnosci",
+      "Cuando cae la oscuridad",
+      "Depois do Anoitecer",
+      "Il buio si avvicina",
+      "Los viajeros de la noche",
+      "Natten har sitt pris",
+      "Pimeyden läheisyys"
+    ],
+    "lb": "https://letterboxd.com/tmdb/11879/",
+    "imdb_score": 6.9,
+    "mc_score": 78,
+    "score": 7.4,
+    "id": "1795944875607zgksqk6x7u",
+    "priority": "High",
+    "owned": false,
+    "added": 1795944875607,
+    "has4k": false
+  },
+  {
     "title": "Certain Women",
     "year": 2016,
     "decade": "2010s",
