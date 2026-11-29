@@ -48267,5 +48267,38 @@
     "format": "4K Blu-ray",
     "watched": false,
     "spine": ""
+  },
+  {
+    "title": "In the Bedroom",
+    "year": 2001,
+    "decade": "2000s",
+    "director": "Todd Field",
+    "country": "United States",
+    "genre": "Drama, Thriller",
+    "runtime": 131,
+    "poster": "https://image.tmdb.org/t/p/w342/IQj11YbraLDyPYaz79jtDoAscc.jpg",
+    "imdb_id": "tt0247425",
+    "tmdb_id": 1999,
+    "synopsis": "Summertime on the coast of Maine, \"In the Bedroom\" centers on the inner dynamics of a family in transition. Matt Fowler is a doctor practicing in his native Maine and is married to New York born Ruth Fowler, a music teacher. His son is involved in a love affair with a local single mother. As the beauty of Maine's brief and fleeting summer comes to an end, these characters find themselves in the midst of unimaginable tragedy.",
+    "cast": [
+      "Tom Wilkinson",
+      "Sissy Spacek",
+      "Nick Stahl"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "Entre Quatro Paredes",
+      "In The Bedroom - Wenn eine Familie zerbricht",
+      "Vidas Privadas",
+      "Yataq Otağında"
+    ],
+    "lb": "https://letterboxd.com/tmdb/1999/",
+    "imdb_score": 7.4,
+    "mc_score": 86,
+    "score": 8,
+    "distributor": "",
+    "format": "Blu-ray",
+    "watched": false,
+    "spine": ""
   }
 ]
