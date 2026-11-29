@@ -1,5 +1,43 @@
 [
   {
+    "title": "Bright Star",
+    "year": 2009,
+    "decade": "2000s",
+    "director": "Jane Campion",
+    "country": "Australia",
+    "genre": "Drama, Romance",
+    "runtime": 119,
+    "poster": "https://image.tmdb.org/t/p/w342/csN6y4nq2kaBiegHaGw0DGp4plf.jpg",
+    "imdb_id": "tt0810784",
+    "tmdb_id": 29963,
+    "synopsis": "In 1818, high-spirited young Fanny Brawne finds herself increasingly intrigued by the handsome but aloof poet John Keats, who lives next door to her family friends the Dilkes. After reading a book of his poetry, she finds herself even more drawn to the taciturn Keats. Although he agrees to teach her about poetry, Keats cannot act on his reciprocated feelings for Fanny, since as a struggling poet he has no money to support a wife.",
+    "cast": [
+      "Abbie Cornish",
+      "Ben Whishaw",
+      "Paul Schneider"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "Bright Star - Die erste Liebe strahlt am hellsten",
+      "Bright Star - Meine Liebe. Ewig.",
+      "Mon amour",
+      "O Brilho de uma Paixão",
+      "灿烂之星",
+      "璀璨情詩",
+      "璀璨情诗",
+      "闪亮的星星"
+    ],
+    "lb": "https://letterboxd.com/tmdb/29963/",
+    "imdb_score": 6.9,
+    "mc_score": 81,
+    "score": 7.5,
+    "id": "1795944737159qoxn9zxg7h",
+    "priority": "High",
+    "owned": false,
+    "added": 1795944737159,
+    "has4k": false
+  },
+  {
     "title": "Chocolat",
     "year": 1988,
     "decade": "1980s",
