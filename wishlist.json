@@ -1,5 +1,43 @@
 [
   {
+    "title": "Petite Maman",
+    "year": 2021,
+    "decade": "2020s",
+    "director": "Céline Sciamma",
+    "country": "France",
+    "genre": "Drama, Fantasy",
+    "runtime": 72,
+    "poster": "https://image.tmdb.org/t/p/w342/fMghdAE1eRk8PdpDftsA574zs0S.jpg",
+    "imdb_id": "tt13204490",
+    "tmdb_id": 749004,
+    "synopsis": "After the death of her beloved grandmother, eight-year-old Nelly meets a strangely familiar girl her own age in the woods. Instantly forming a connection with this mysterious new friend, Nelly embarks on a fantastical journey of discovery which helps her come to terms with this newfound loss.",
+    "cast": [
+      "Joséphine Sanz",
+      "Gabrielle Sanz",
+      "Nina Meurisse"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "Imma Ktana",
+      "Küçük Anne",
+      "Lille mamma",
+      "Little Mom",
+      "Maja lapsuuden reunalla",
+      "Mala mama",
+      "Maminka",
+      "Mała mama"
+    ],
+    "lb": "https://letterboxd.com/tmdb/749004/",
+    "imdb_score": 7.3,
+    "mc_score": 93,
+    "score": 8.3,
+    "id": "1795944943869inejy0kqn2",
+    "priority": "High",
+    "owned": false,
+    "added": 1795944943869,
+    "has4k": false
+  },
+  {
     "title": "Strange Days",
     "year": 1995,
     "decade": "1990s",
