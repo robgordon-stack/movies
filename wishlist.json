@@ -1,5 +1,42 @@
 [
   {
+    "title": "Memories of Underdevelopment",
+    "year": 1968,
+    "decade": "1960s",
+    "director": "Tomás Gutiérrez Alea",
+    "country": "Cuba",
+    "genre": "Drama",
+    "runtime": 99,
+    "poster": "https://image.tmdb.org/t/p/w342/av7zEHpOyzmm86VPRa68zOLaBqf.jpg",
+    "imdb_id": "tt0063291",
+    "tmdb_id": 47576,
+    "synopsis": "In the aftermath of the Bay of Pigs incident, Sergio chooses to stay behind in Cuba while his wife and family escape to neighboring Miami. Alone in a brave new world, Sergio observes the constant threat of foreign invasion while chasing young women all over Havana. He finally meets Elena, a young girl he seeks to mould into the image of his ex-wife, but at what cost to himself?",
+    "cast": [
+      "Sergio Corrieri",
+      "Daisy Granados",
+      "Eslinda Núñez"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "Erinnerungen an die Unterentwicklung",
+      "Memorias del Subdesarrollo",
+      "Memorias del subdesarrollo",
+      "Memorie del sottosviluppo",
+      "Minnen från underutvecklingens tid",
+      "Minner fra underutviklingen",
+      "Muistoja alikehityksen ajoilta",
+      "Mémoires du sous-développement"
+    ],
+    "lb": "https://letterboxd.com/tmdb/47576/",
+    "imdb_score": 7.6,
+    "score": 7.6,
+    "id": "1795945186859z18jj5yhkpq",
+    "priority": "Someday",
+    "owned": false,
+    "added": 1795945186859,
+    "has4k": false
+  },
+  {
     "title": "The Asthenic Syndrome",
     "year": 1989,
     "decade": "1980s",
