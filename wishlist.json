@@ -1,5 +1,41 @@
 [
   {
+    "title": "Black God, White Devil",
+    "year": 1964,
+    "decade": "1960s",
+    "director": "Glauber Rocha",
+    "country": "Brazil",
+    "genre": "Adventure, Western, Drama",
+    "runtime": 120,
+    "poster": "https://image.tmdb.org/t/p/w342/keNDV8nbgVLiCUyzObisEDxdAI4.jpg",
+    "imdb_id": "tt0058006",
+    "tmdb_id": 67612,
+    "synopsis": "Wanted for killing his boss, Manuel flees with his wife Rosa to the sertão, the barren landscape of Northern Brazil. Thrust into a primordial violent region, Manuel and Rosa come under the influence and control of a series of frightening figures.",
+    "cast": [
+      "Geraldo del Rey",
+      "Yoná Magalhães",
+      "Othon Bastos"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "Black God White Devil",
+      "Deus e o Diabo na Terra do Sol",
+      "Dios y el diablo en la tierra del sol",
+      "God and the Devil in the Land of the Sun",
+      "Gott und der Teufel im Lande der Sonne",
+      "Il Dio Nero e il Diavolo Biondo",
+      "Le Dieu noir et le diable blond"
+    ],
+    "lb": "https://letterboxd.com/tmdb/67612/",
+    "imdb_score": 7.2,
+    "score": 7.2,
+    "id": "1795945208420eryswle6biw",
+    "priority": "Someday",
+    "owned": false,
+    "added": 1795945208420,
+    "has4k": false
+  },
+  {
     "title": "Memories of Underdevelopment",
     "year": 1968,
     "decade": "1960s",
