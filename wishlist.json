@@ -1,5 +1,36 @@
 [
   {
+    "title": "Bamako",
+    "year": 2007,
+    "decade": "2000s",
+    "director": "Abderrahmane Sissako",
+    "country": "France",
+    "genre": "Drama",
+    "runtime": 115,
+    "poster": "https://image.tmdb.org/t/p/w342/5QC4URE5MKnzBwk8vNNtvMoLIxl.jpg",
+    "imdb_id": "tt0814666",
+    "tmdb_id": 62652,
+    "synopsis": "Caught in the stranglehold of debt and structural adjustment, Africa is fighting for its survival. In the face of disaster, representatives of African society bring an action against international financial institutions. The trial takes place in Bamako, in the yard of a house, among its inhabitants.",
+    "cast": [
+      "Aïssa Maïga",
+      "Tiécoura Traoré",
+      "Maimouna Hélène Diarra"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "The Court"
+    ],
+    "lb": "https://letterboxd.com/tmdb/62652/",
+    "imdb_score": 6.7,
+    "mc_score": 81,
+    "score": 7.4,
+    "id": "1795945465707jut1t4dyir",
+    "priority": "Someday",
+    "owned": false,
+    "added": 1795945465707,
+    "has4k": false
+  },
+  {
     "title": "Yeelen",
     "year": 1987,
     "decade": "1980s",
