@@ -1,5 +1,43 @@
 [
   {
+    "title": "Dumb and Dumber",
+    "year": 1994,
+    "decade": "1990s",
+    "director": "Peter Farrelly",
+    "country": "United States",
+    "genre": "Comedy",
+    "runtime": 107,
+    "poster": "https://image.tmdb.org/t/p/w342/4LdpBXiCyGKkR8FGHgjKlphrfUc.jpg",
+    "imdb_id": "tt0109686",
+    "tmdb_id": 8467,
+    "synopsis": "Lloyd and Harry are two men whose stupidity is really indescribable. When Mary, a beautiful woman, loses an important suitcase with money before she leaves for Aspen, the two friends (who have found the suitcase) decide to return it to her. After some \"adventures\" they finally get to Aspen where, using the lost money they live it up and fight for Mary's heart.",
+    "cast": [
+      "Jim Carrey",
+      "Jeff Daniels",
+      "Lauren Holly"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "A Power Tool Is Not a Toy",
+      "Axmaq ilə Avam",
+      "Debi & Lóide: Dois Idiotas em Apuros",
+      "Dum dummere",
+      "Dumb & Dumber",
+      "Dumb Happens",
+      "La cloche et l'idiot",
+      "Misled and Uninformed"
+    ],
+    "lb": "https://letterboxd.com/tmdb/8467/",
+    "imdb_score": 7.3,
+    "mc_score": 41,
+    "score": 5.7,
+    "id": "1796419564452fxxjmcg4fwb",
+    "priority": "Must Own",
+    "owned": false,
+    "added": 1796419564452,
+    "has4k": false
+  },
+  {
     "title": "Heaven's Gate",
     "year": 1980,
     "decade": "1980s",
