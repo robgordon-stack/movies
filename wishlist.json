@@ -1,5 +1,43 @@
 [
   {
+    "title": "Heaven's Gate",
+    "year": 1980,
+    "decade": "1980s",
+    "director": "Michael Cimino",
+    "country": "United States",
+    "genre": "Drama, Western, History",
+    "runtime": 217,
+    "poster": "https://image.tmdb.org/t/p/w342/kW4Vk31nhtKPKGuYMaVATq3wcHC.jpg",
+    "imdb_id": "tt0080855",
+    "tmdb_id": 10935,
+    "synopsis": "Harvard graduate James Averill serves as the sheriff of prosperous Jackson County, Wyoming, standing at the center of a conflict between impoverished immigrants and affluent cattle farmers. Politically connected ranchers enlist mercenary Nathan Champion—who is also vying for the affections of local madam Ella Watson—to combat the immigrant uprising. As tensions escalate, both Averill and Champion start to question their decisions.",
+    "cast": [
+      "Kris Kristofferson",
+      "Christopher Walken",
+      "John Hurt"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "A mennyország kapuja",
+      "As Portas do Céu",
+      "Das Tor zum Himmel",
+      "Debesu vārti",
+      "Heaven’s Gate – Das Tor zum Himmel",
+      "Himmelporten",
+      "I cancelli del cielo",
+      "La Porte du paradis"
+    ],
+    "lb": "https://letterboxd.com/tmdb/10935/",
+    "imdb_score": 6.7,
+    "mc_score": 57,
+    "score": 6.2,
+    "id": "1796419462227h5zcdngm5mj",
+    "priority": "High",
+    "owned": false,
+    "added": 1796419462227,
+    "has4k": false
+  },
+  {
     "title": "My Darling Clementine",
     "year": 1946,
     "decade": "1940s",
