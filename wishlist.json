@@ -1,5 +1,43 @@
 [
   {
+    "title": "Hud",
+    "year": 1963,
+    "decade": "1960s",
+    "director": "Martin Ritt",
+    "country": "United States",
+    "genre": "Drama, Western",
+    "runtime": 112,
+    "poster": "https://image.tmdb.org/t/p/w342/54HnZLY03BN9jc1yVCrzZaWxMGG.jpg",
+    "imdb_id": "tt0057163",
+    "tmdb_id": 24748,
+    "synopsis": "Hud Bannon is a ruthless young man who tarnishes everything and everyone he touches. Hud represents the perfect embodiment of alienated youth, out for kicks with no regard for the consequences. There is bitter conflict between the callous Hud and his stern and highly principled father, Homer. Hud's nephew Lon admires Hud's cheating ways, though he soon becomes too aware of Hud's reckless amorality to bear him anymore. In the world of the takers and the taken, Hud is a winner. He's a cheat, but, he explains, \"I always say the law was meant to be interpreted in a lenient manner.\"",
+    "cast": [
+      "Paul Newman",
+      "Melvyn Douglas",
+      "Patricia Neal"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "Der Wildeste unter tausend",
+      "El indomable",
+      "Hud, el más salvaje entre mil",
+      "Hud: O Mais Selvagem Entre Mil",
+      "Le plus sauvage d'entre tous",
+      "O Indomado",
+      "ハッド"
+    ],
+    "lb": "https://letterboxd.com/tmdb/24748/",
+    "imdb_score": 7.8,
+    "rt_score": 0.85,
+    "mc_score": 62,
+    "score": 7.5,
+    "id": "17971452899908svc9brq9pb",
+    "priority": "High",
+    "owned": false,
+    "added": 1797145289990,
+    "has4k": false
+  },
+  {
     "title": "Letter Never Sent",
     "year": 1960,
     "decade": "1960s",
