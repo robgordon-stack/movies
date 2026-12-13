@@ -1,5 +1,42 @@
 [
   {
+    "title": "The Spy Who Came In from the Cold",
+    "year": 1965,
+    "decade": "1960s",
+    "director": "Martin Ritt",
+    "country": "United Kingdom",
+    "genre": "Drama, Thriller",
+    "runtime": 112,
+    "poster": "https://image.tmdb.org/t/p/w342/lN3PWv6cW22mqXDcgGZgK1Aa2gh.jpg",
+    "imdb_id": "tt0059749",
+    "tmdb_id": 13580,
+    "synopsis": "British agent Alec Leamas refuses to come in from the Cold War during the 1960s, choosing to face another mission, which may prove to be his final one.",
+    "cast": [
+      "Richard Burton",
+      "Claire Bloom",
+      "Oskar Werner"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "A kem aki a hidegbol jott",
+      "El espía que surgió del frío",
+      "La spia che venne dal freddo",
+      "Spionen som kom in från kylan",
+      "Spionen som kom inn fra kulden",
+      "Шпијун који се склонио у заветрину",
+      "Шпијун који је дошао са хладноће"
+    ],
+    "lb": "https://letterboxd.com/tmdb/13580/",
+    "imdb_score": 7.5,
+    "rt_score": 0.85,
+    "score": 8,
+    "id": "17971453493119p6qmybzd1c",
+    "priority": "High",
+    "owned": false,
+    "added": 1797145349312,
+    "has4k": false
+  },
+  {
     "title": "Hud",
     "year": 1963,
     "decade": "1960s",
