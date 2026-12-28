@@ -49558,5 +49558,41 @@
     "format": "Blu-ray",
     "watched": false,
     "spine": ""
+  },
+  {
+    "title": "The Gleaners and I",
+    "year": 2000,
+    "decade": "2000s",
+    "director": "Agnès Varda",
+    "country": "France",
+    "genre": "Documentary",
+    "runtime": 82,
+    "poster": "https://image.tmdb.org/t/p/w342/6IdCTKi4Eu7i897jpe59wIDGCri.jpg",
+    "imdb_id": "tt0247380",
+    "tmdb_id": 44379,
+    "synopsis": "Varda focuses her eye on gleaners: those who scour already-reaped fields for the odd potato or turnip. Her investigation leads from forgotten corners of the French countryside to off-hours at the green markets of Paris, following those who insist on finding a use for that which society has cast off, whether out of necessity or activism.",
+    "cast": [
+      "Agnès Varda",
+      "Bodan Litnanski",
+      "François Wertheimer"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "Les Glaneurs et la Glaneuse",
+      "Los hurgadores y yo",
+      "Ochibo Hiroi",
+      "Збирачі і збирачка",
+      "艾格妮撿風景",
+      "이삭 줍는 사람들과 나"
+    ],
+    "lb": "https://letterboxd.com/tmdb/44379/",
+    "imdb_score": 7.7,
+    "rt_score": 0.95,
+    "mc_score": 86,
+    "score": 8.6,
+    "distributor": "Curzon",
+    "format": "Blu-ray",
+    "watched": false,
+    "spine": ""
   }
 ]
