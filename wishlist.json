@@ -12379,57 +12379,6 @@
     ]
   },
   {
-    "id": "1775363589985rstiihcjugn",
-    "title": "Cleo from 5 to 7",
-    "priority": "Must Own",
-    "added": 1775363589985,
-    "owned": false,
-    "poster": "https://image.tmdb.org/t/p/w500/oelBStY4xpguaplRv15P3Za7Xsr.jpg",
-    "imdb_id": "tt0055852",
-    "year": 1962,
-    "runtime": 90,
-    "genre": "Drama",
-    "country": "France",
-    "director": "Agnès Varda",
-    "tmdb_id": 499,
-    "lb": "https://letterboxd.com/film/cleo-from-5-to-7/",
-    "has4k": false,
-    "score": 8.7,
-    "imdb_score": 7.9,
-    "lb_score": 4.2,
-    "rt_score": 0.97,
-    "distributor": "Criterion",
-    "similar": [
-      {
-        "title": "One Sings, the Other Doesn't",
-        "year": 1977,
-        "imdb_id": "tt0076567"
-      },
-      {
-        "title": "Le Bonheur",
-        "year": 1965,
-        "imdb_id": "tt0058937"
-      }
-    ],
-    "female_director": true,
-    "synopsis": "Agnès Varda eloquently captures Paris in the sixties with this real-time portrait of a singer set adrift in the city as she awaits test results of a biopsy. A chronicle of the minutes of one woman’s life, Cléo from 5 to 7 is a spirited mix of vivid vérité and melodrama, featuring a score by Michel Legrand and cameos by Jean-Luc Godard and Anna Karina.",
-    "cast": [
-      "Corinne Marchand",
-      "Antoine Bourseiller",
-      "Dominique Davray"
-    ],
-    "alt_titles": [
-      "5 ji kara 7 ji made no Kureo",
-      "Cleo - Mittwoch zwischen 5 und 7",
-      "Cleo viidestä seitsemään",
-      "Cléo de 5 à 7",
-      "Cléo de cinq à sept",
-      "Cléo från 5 till 7",
-      "Cléo från fem till sju",
-      "Cléo od pěti do sedmi"
-    ]
-  },
-  {
     "id": "1775391551451f5eydj2l5x",
     "title": "My Neighbor Totoro",
     "year": 1988,
