@@ -49342,5 +49342,43 @@
     "format": "Blu-ray",
     "watched": false,
     "spine": ""
+  },
+  {
+    "title": "Cléo from 5 to 7",
+    "year": 1962,
+    "decade": "1960s",
+    "director": "Agnès Varda",
+    "country": "France",
+    "genre": "Drama",
+    "runtime": 90,
+    "poster": "https://image.tmdb.org/t/p/w342/oelBStY4xpguaplRv15P3Za7Xsr.jpg",
+    "imdb_id": "tt0055852",
+    "tmdb_id": 499,
+    "synopsis": "Paris, in the 1960s. A singer drifts around the city as she awaits test results of a biopsy.",
+    "cast": [
+      "Corinne Marchand",
+      "Antoine Bourseiller",
+      "Dominique Davray"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "5 ji kara 7 ji made no Kureo",
+      "Cleo - Mittwoch zwischen 5 und 7",
+      "Cleo viidestä seitsemään",
+      "Cléo de 5 à 7",
+      "Cléo de cinq à sept",
+      "Cléo från 5 till 7",
+      "Cléo från fem till sju",
+      "Cléo od pěti do sedmi"
+    ],
+    "lb": "https://letterboxd.com/tmdb/499/",
+    "imdb_score": 7.8,
+    "rt_score": 0.93,
+    "mc_score": 87,
+    "score": 8.6,
+    "distributor": "Criterion",
+    "format": "Blu-ray",
+    "watched": false,
+    "spine": ""
   }
 ]
