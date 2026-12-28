@@ -49380,5 +49380,42 @@
     "format": "Blu-ray",
     "watched": false,
     "spine": ""
+  },
+  {
+    "title": "Happiness",
+    "year": 1965,
+    "decade": "1960s",
+    "director": "Agnès Varda",
+    "country": "France",
+    "genre": "Drama, Romance",
+    "runtime": 80,
+    "poster": "https://image.tmdb.org/t/p/w342/1mNJ4PFyECg2j09upmzcspZypFd.jpg",
+    "imdb_id": "tt0058985",
+    "tmdb_id": 53023,
+    "synopsis": "Though married to the good-natured, beautiful Thérèse, young husband and father François finds himself falling unquestioningly into an affair with an attractive postal worker.",
+    "cast": [
+      "Jean-Claude Drouot",
+      "Claire Drouot",
+      "Olivier Drouot"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "A Felicidade",
+      "As Duas Faces da Felicidade",
+      "Boldogság",
+      "Das Glück",
+      "Dyo gynaikes ki enas andras",
+      "Glück aus dem Blickwinkel des Mannes",
+      "Het geluk",
+      "I eftyhia"
+    ],
+    "lb": "https://letterboxd.com/tmdb/53023/",
+    "imdb_score": 7.6,
+    "rt_score": 0.88,
+    "score": 8.2,
+    "distributor": "",
+    "format": "Blu-ray",
+    "watched": false,
+    "spine": ""
   }
 ]
