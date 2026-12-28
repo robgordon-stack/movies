@@ -13098,64 +13098,6 @@
     ]
   },
   {
-    "id": "1775371570590nupx8lx1ioq",
-    "title": "Minority Report",
-    "year": 2002,
-    "director": "Steven Spielberg",
-    "poster": "https://image.tmdb.org/t/p/w1280/ccqpHq5tk5W4ymbSbuoy4uYOxFI.jpg",
-    "imdb_id": "tt0181689",
-    "genre": "Action, Crime, Mystery",
-    "country": "United States",
-    "runtime": 145,
-    "priority": "High",
-    "notes": null,
-    "owned": false,
-    "added": 1775371570590,
-    "has4k": true,
-    "distributor": null,
-    "lb": "https://letterboxd.com/film/minority-report/",
-    "score": 8,
-    "imdb_score": 7.6,
-    "lb_score": 3.7,
-    "rt_score": 0.9,
-    "mc_score": 80,
-    "similar": [
-      {
-        "title": "A Scanner Darkly",
-        "year": 2006,
-        "imdb_id": "tt0405296"
-      },
-      {
-        "title": "Blade Runner",
-        "year": 1982,
-        "imdb_id": "tt0083658"
-      },
-      {
-        "title": "Twelve Monkeys",
-        "year": 1995,
-        "imdb_id": "tt0114746"
-      }
-    ],
-    "tmdb_id": 180,
-    "female_director": false,
-    "synopsis": "John Anderton is a top 'Precrime' cop in the late-21st century, when technology can predict crimes before they're committed. But Anderton becomes the quarry when another investigator targets him for a murder charge.",
-    "cast": [
-      "Tom Cruise",
-      "Colin Farrell",
-      "Samantha Morton"
-    ],
-    "alt_titles": [
-      "Osoblyva dumka",
-      "Osoboye mneniye",
-      "Raport Mniejszości",
-      "Rapport minoritaire",
-      "Second Sight",
-      "Sentencia Previa",
-      "Spetsialen doklad",
-      "Suvišni izveštaj"
-    ]
-  },
-  {
     "id": "177537155579129ijzhk054x",
     "title": "Jackie Brown",
     "year": 1997,
