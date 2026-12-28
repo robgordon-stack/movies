@@ -49417,5 +49417,41 @@
     "format": "Blu-ray",
     "watched": false,
     "spine": ""
+  },
+  {
+    "title": "La Pointe Courte",
+    "year": 1956,
+    "decade": "1950s",
+    "director": "Agnès Varda",
+    "country": "France",
+    "genre": "Drama, Romance",
+    "runtime": 80,
+    "poster": "https://image.tmdb.org/t/p/w342/1DPhfrKomB371wvpfLxFQN67HeZ.jpg",
+    "imdb_id": "tt0048499",
+    "tmdb_id": 54436,
+    "synopsis": "A penetrating study of a marriage on the rocks, set against the backdrop of a small Mediterranean fishing village. Both a stylized depiction of the complicated relationship between a married couple and a documentary-like look at the daily struggles of the inhabitants of Sète in the South of France.",
+    "cast": [
+      "Philippe Noiret",
+      "Silvia Monfort",
+      "Marcel Jouet"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "La Pointe courte",
+      "La Pointe-Courte",
+      "La pointe courte",
+      "Short Point",
+      "[la pwɛ̃t kuʁt]",
+      "Пуэнт-Курт",
+      "লা পোয়্যাঁত কুর্ত",
+      "短岬村"
+    ],
+    "lb": "https://letterboxd.com/tmdb/54436/",
+    "imdb_score": 7,
+    "score": 7,
+    "distributor": "",
+    "format": "Blu-ray",
+    "watched": false,
+    "spine": ""
   }
 ]
