@@ -9086,62 +9086,6 @@
     ]
   },
   {
-    "id": "1775427875182r5fbxw41hl",
-    "title": "The Gleaners & I",
-    "year": 2000,
-    "director": "Agnès Varda",
-    "poster": "https://image.tmdb.org/t/p/w1280/6IdCTKi4Eu7i897jpe59wIDGCri.jpg",
-    "imdb_id": "tt0247380",
-    "genre": "Documentary",
-    "country": "France",
-    "runtime": 82,
-    "priority": "High",
-    "notes": null,
-    "owned": false,
-    "added": 1775427875718,
-    "has4k": false,
-    "lb": "https://letterboxd.com/film/the-gleaners-and-i/",
-    "score": 8.5,
-    "imdb_score": 7.5,
-    "lb_score": 4.1,
-    "rt_score": 0.97,
-    "distributor": "Curzon",
-    "similar": [
-      {
-        "title": "Faces Places",
-        "year": 2017,
-        "imdb_id": "tt6099498"
-      },
-      {
-        "title": "Daguerréotypes",
-        "year": 1976,
-        "imdb_id": "tt0194669"
-      },
-      {
-        "title": "The Beaches of Agnès",
-        "year": 2008,
-        "imdb_id": "tt1271188"
-      }
-    ],
-    "tmdb_id": 44379,
-    "female_director": true,
-    "synopsis": "Varda focuses her eye on gleaners: those who scour already-reaped fields for the odd potato or turnip. Her investigation leads from forgotten corners of the French countryside to off-hours at the green markets of Paris, following those who insist on finding a use for that which society has cast off, whether out of necessity or activism.",
-    "cast": [
-      "Agnès Varda",
-      "Bodan Litnanski",
-      "François Wertheimer"
-    ],
-    "alt_titles": [
-      "Les Glaneurs et la Glaneuse",
-      "Los hurgadores y yo",
-      "Ochibo Hiroi",
-      "The Gleaners and I",
-      "Збирачі і збирачка",
-      "艾格妮撿風景",
-      "이삭 줍는 사람들과 나"
-    ]
-  },
-  {
     "id": "1775427840044f83wjox5la",
     "title": "Battleship Potemkin",
     "year": 1925,
