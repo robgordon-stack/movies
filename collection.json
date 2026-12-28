@@ -49453,5 +49453,40 @@
     "format": "Blu-ray",
     "watched": false,
     "spine": ""
+  },
+  {
+    "title": "One Sings, the Other Doesn't",
+    "year": 1977,
+    "decade": "1970s",
+    "director": "Agnès Varda",
+    "country": "France",
+    "genre": "Drama, Music",
+    "runtime": 122,
+    "poster": "https://image.tmdb.org/t/p/w342/b3YTxT8LM1AWeWyrAXd3b0kjjzz.jpg",
+    "imdb_id": "tt0076855",
+    "tmdb_id": 63318,
+    "synopsis": "The intertwined lives of two women in 1970s France, set against the progress of the women's movement in which Agnes Varda was involved. Pomme and Suzanne meet when Pomme helps Suzanne obtain an abortion after a third pregnancy which she cannot afford. They lose contact but meet again ten years later. Pomme has become an unconventional singer, Suzanne a serious community worker - despite the contrast they remain friends and share in the various dramas of each others' lives, in the process affirming their different female identities.",
+    "cast": [
+      "Thérèse Liotard",
+      "Valérie Mairesse",
+      "Robert Dadiès"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "Biri Şarkı Söylüyor, Diğeri Söylemiyor",
+      "L'une chante, l'autre pas",
+      "Sjunger, sjunger ej",
+      "Una canta, la otra no",
+      "Одна поет, другая нет",
+      "노래하는 여자, 노래하지 않는 여자"
+    ],
+    "lb": "https://letterboxd.com/tmdb/63318/",
+    "imdb_score": 7.4,
+    "rt_score": 0.65,
+    "score": 7,
+    "distributor": "",
+    "format": "Blu-ray",
+    "watched": false,
+    "spine": ""
   }
 ]
