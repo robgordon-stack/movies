@@ -49488,5 +49488,42 @@
     "format": "Blu-ray",
     "watched": false,
     "spine": ""
+  },
+  {
+    "title": "Vagabond",
+    "year": 1985,
+    "decade": "1980s",
+    "director": "Agnès Varda",
+    "country": "France",
+    "genre": "Drama",
+    "runtime": 106,
+    "poster": "https://image.tmdb.org/t/p/w342/pHw4CHC389eWaUa83PZKOfv6OAt.jpg",
+    "imdb_id": "tt0089960",
+    "tmdb_id": 44018,
+    "synopsis": "Mona Bergeron is dead, her frozen body found in a ditch in the French countryside. From this, the film flashes back to the weeks leading up to her death. Through these flashbacks, Mona gradually declines as she travels from place to place, taking odd jobs and staying with whomever will offer her a place to sleep. Mona is fiercely independent, craving freedom over comfort, but it is this desire to be free that will eventually lead to her demise.",
+    "cast": [
+      "Sandrine Bonnaire",
+      "Macha Méril",
+      "Yolande Moreau"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "Bez dachu i praw",
+      "Bez pajumtes, bez tiesībām",
+      "En pige på drift",
+      "Fuyu no Tabi",
+      "Ik Zie Nog Wel",
+      "Khane-be-doosh",
+      "Kuin taivaan lintu",
+      "Os Renegados"
+    ],
+    "lb": "https://letterboxd.com/tmdb/44018/",
+    "imdb_score": 7.6,
+    "rt_score": 1,
+    "score": 8.8,
+    "distributor": "Criterion",
+    "format": "Blu-ray",
+    "watched": false,
+    "spine": ""
   }
 ]
