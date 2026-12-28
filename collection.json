@@ -49663,5 +49663,43 @@
     "format": "4K Blu-ray",
     "watched": false,
     "spine": ""
+  },
+  {
+    "title": "Minority Report",
+    "year": 2002,
+    "decade": "2000s",
+    "director": "Steven Spielberg",
+    "country": "United States",
+    "genre": "Sci-Fi, Action, Thriller",
+    "runtime": 145,
+    "poster": "https://image.tmdb.org/t/p/w342/qtgFcnwh9dAFLocsDk2ySDVS8UF.jpg",
+    "imdb_id": "tt0181689",
+    "tmdb_id": 180,
+    "synopsis": "John Anderton is a top 'Precrime' cop in the late-21st century, when technology can predict crimes before they're committed. But Anderton becomes the quarry when another investigator targets him for a murder charge.",
+    "cast": [
+      "Tom Cruise",
+      "Colin Farrell",
+      "Samantha Morton"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "Osoblyva dumka",
+      "Osoboye mneniye",
+      "Raport Mniejszości",
+      "Rapport minoritaire",
+      "Second Sight",
+      "Sentencia Previa",
+      "Spetsialen doklad",
+      "Suvišni izveštaj"
+    ],
+    "lb": "https://letterboxd.com/tmdb/180/",
+    "imdb_score": 7.6,
+    "rt_score": 0.89,
+    "mc_score": 80,
+    "score": 8.2,
+    "distributor": "",
+    "format": "4K Blu-ray",
+    "watched": false,
+    "spine": ""
   }
 ]
