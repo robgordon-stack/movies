@@ -49525,5 +49525,38 @@
     "format": "Blu-ray",
     "watched": false,
     "spine": ""
+  },
+  {
+    "title": "Jacquot",
+    "year": 1991,
+    "decade": "1990s",
+    "director": "Agnès Varda",
+    "country": "France",
+    "genre": "Drama",
+    "runtime": 120,
+    "poster": "https://image.tmdb.org/t/p/w342/cg0Z7kqFbDOBWNanI7uYHzsTiU5.jpg",
+    "imdb_id": "tt0102141",
+    "tmdb_id": 41789,
+    "synopsis": "Jacquot Demy, the son of a garage owner and a hairdresser, is fascinated by cinema and decides to pursue his dream of becoming a filmmaker by any means necessary.",
+    "cast": [
+      "Philippe Maron",
+      "Edouard Joubeaud",
+      "Laurent Monnier"
+    ],
+    "female_director": false,
+    "alt_titles": [
+      "Jacquot de Nantes",
+      "Jacquot of Nantes",
+      "南特的雅克·德米",
+      "낭트의 자코"
+    ],
+    "lb": "https://letterboxd.com/tmdb/41789/",
+    "imdb_score": 7.6,
+    "rt_score": 0.83,
+    "score": 8,
+    "distributor": "",
+    "format": "Blu-ray",
+    "watched": false,
+    "spine": ""
   }
 ]
